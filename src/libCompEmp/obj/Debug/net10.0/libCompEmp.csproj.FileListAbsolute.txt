@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\bin\Debug\net10.0\libCompEmp.deps.json
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\bin\Debug\net10.0\libCompEmp.dll
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\bin\Debug\net10.0\libCompEmp.pdb
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\libCompEmp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\libCompEmp.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\libCompEmp.AssemblyInfo.cs
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\libCompEmp.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\libCompEmp.dll
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\refint\libCompEmp.dll
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\libCompEmp.pdb
+C:\Users\user\Desktop\Берестов\Бизнес логика\src\libCompEmp\obj\Debug\net10.0\ref\libCompEmp.dll
